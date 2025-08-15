@@ -1,0 +1,104 @@
+.nav-links {
+    text-decoration: none;
+}
+
+.nav-links.active {
+    text-decoration: underline;
+    color: blue;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f3f4f7;
+}
+
+.form-container {
+    background: linear-gradient(135deg, #ff7eb3, #ff758c);
+}
+
+.form-wrapper {
+    background: #fff;
+    width: 30%;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+}
+
+.form-header h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.form-content {
+    margin: 20px 0;
+}
+
+.input-box {
+    margin-bottom: 15px;
+}
+
+.input-box input,
+.input-box textarea {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 16px;
+}
+
+.input-box input:focus,
+.input-box textarea:focus {
+    border-color: #ff758c;
+    box-shadow: 0 0 5px rgba(255, 117, 140, 0.5);
+}
+
+.checkbox {
+    text-align: left;
+    margin-top: 10px;
+}
+
+.button-box {
+    margin-top: 15px;
+}
+
+.btn-submit {
+    width: 80%;
+    padding: 10px;
+    background-color: #ff758c;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #ff7eb3;
+}
+
+.form-footer {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.toggle-link {
+    color: #ff758c;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.toggle-link:hover {
+    color: #ff7eb3;
+}
+
+.password-error-block {
+    margin-left: 50px;
+    text-align: left;
+    color: red;
+}
